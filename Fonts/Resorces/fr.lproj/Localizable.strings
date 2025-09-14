@@ -1,0 +1,77 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+"Save" = "Sauvegarder";
+"Error" = "Erreur";
+"Success" = "Succès";
+"Done" = "Terminé";
+"Ok" = "D'accord";
+"Back" = "Retour";
+"Next" = "Suivant";
+"Continue" = "Continuer";
+"Help" = "Aide";
+"Sorry" = "Désolé";
+"Tabbar.Info" = "Info";
+"Tabbar.Drafts" = "Brouillons";
+"Tabbar.Main" = "Principal";
+
+"Onboarding.Title" = "Sublimez vos Stories avec des Polices Magnifiques !";
+"Onboarding.Message1" = "Libérez votre Imagination — Choisissez des Polices qui Donnent Vie à vos Mots !";
+"Onboarding.Message2" = "Plongez dans une Bibliothèque de Polices et Perfectionnez vos Créations !";
+"Onboarding.Message3" = "Brillez avec des Polices Exclusives et Affichez votre Style au Monde !";
+"Onboarding.Message4" = "Découvrez FontellaIA — Votre Amie Créative pour des Légendes Parfaites !";
+"Onboarding.Message5" = "Discutez avec FontellaIA pour des Idées de Texte Accrocheuses pour vos Photos !";
+"Onboarding.Message6" = "À court de Mots ? FontellaIA Propose des Textes Éblouissants en Secondes !";
+"Onboarding.Message7" = "Boostez vos Posts avec les Idées Uniques de FontellaIA — Essayez Maintenant !";
+
+"Error.Message.Purchase" = "Nous nous excusons, votre achat n’a pas été complété.";
+"Error.Message.EmptyImage" = "Il n'y a pas d'image à sauvegarder pour le moment.";
+"Error.Message.Saving" = "Erreur lors de la sauvegarde de l'image :";
+"Success.Message.Saving" = "Image enregistrée avec succès dans la galerie.";
+"Error.Message.Limit" = "Vous avez atteint la limite quotidienne d'enregistrements gratuits. Cette limite sera réinitialisée demain. Si vous souhaitez un accès illimité, vous pouvez acheter l'abonnement Pro.";
+"Error.Message.ProContent" = "Cette police et d'autres fonctionnalités premium sont uniquement disponibles avec un abonnement Pro. Si vous souhaitez un accès illimité, vous pouvez acheter l'abonnement Pro.";
+"Drafts.Header" = "Mes brouillons :";
+
+"Info.FirstSection" = "Compte & Paiement :";
+"Info.SecondSection" = "Légal & Support :";
+"Info.ThirdSection" = "Évaluation & Partage :";
+"Info.LicensePayment" = "Acheter Pro";
+"Info.LicensePayment.Manage" = "Gérer Pro";
+"Info.RestorePurchases" = "Restaurer les achats";
+"Info.DataBackup" = "Sauvegarde des données";
+"Info.EnterPromoCode" = "Entrez le code promo";
+"Info.UserAgreement" = "Contrat utilisateur";
+"Info.PrivacyPolicy" = "Politique de confidentialité";
+"Info.HelpInstructionsTraining" = "Aide / Instructions";
+"Info.ContactInfo" = "Contactez-nous";
+"Info.Rate" = "Évaluez l’application";
+"Info.InviteFriends" = "Invitez des amis";
+
+"Subs.Monthly" = "Mensuel";
+"Subs.Yearly" = "Annuel";
+"Subs.Text" = "- Polices exclusives illimitées\n- Partage illimité";
+"Subs.Plan.Savingtext" = "Ou ÉCONOMISEZ 33% avec un";
+"Subs.Plan.Yearly1" = "Annuel : 14 jours gratuits, puis ";
+"Subs.Plan.Yearly2" = "/an — annulez quand vous voulez !";
+"Subs.Plan.Monthly1" = "Mensuel : 14 jours gratuits, puis ";
+"Subs.Plan.Monthly2" = "/mois — annulez quand vous voulez !";
+"FreeTrial.daysLeft" = "jours d’essai gratuit restants";
+
+"AI" = "IA";
+"FontellaAIChat" = "Chat avec FontellaIA";
+"AIBot.systemPromptFirst" = "Tu es un assistant créatif. Ton rôle est d’aider les utilisateurs à trouver un texte accrocheur, engageant et descriptif pour leur image. Le texte doit être esthétiquement plaisant, correspondre à l’ambiance ou au thème de l’image, et utiliser les polices créatives de l’application. Pose des questions sur le contenu, l’émotion ou le message de l’image, puis propose des suggestions originales et personnalisées pour exprimer leurs idées de manière unique.";
+"AIBot.systemPrompt" = "Je veux que tu te souviennes que je cherche un texte accrocheur, engageant et descriptif pour mon image.";
+"AIBot.Limit" = "Vous avez atteint la limite du jour. Passez à Pro pour continuer.";
+"AIBot.subscribe" = "Passez à Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Salut";
+"AI.Startmessage1" = "Besoin d’idées pour vos posts ? Je suis FontellaIA, votre assistant IA sympa !";
+"AI.Startmessage2" = "Choisissez un thème, je vais brainstormer des idées de posts pour vous.";
+"AI.EndMessage" = "Qu’en pensez-vous ? Si ce n’est pas parfait, je peux proposer autre chose !\n(Appuyez sur j’aime pour utiliser le modèle ou sur je n’aime pas pour regénérer)";
+
+

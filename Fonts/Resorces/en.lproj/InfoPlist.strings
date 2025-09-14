@@ -1,0 +1,9 @@
+/* 
+  InfoPlist.strings
+  Fonts
+
+  Created by Mikita on 29.01.25.
+  
+*/
+
+"NSPhotoLibraryUsageDescription" = "We need access to your photos to allow you to save images.";

@@ -1,0 +1,79 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+"Save" = "Salva";
+"Error" = "Errore";
+"Success" = "Successo";
+"Done" = "Fatto";
+"Ok" = "Ok";
+"Back" = "Indietro";
+"Next" = "Avanti";
+"Continue" = "Continua";
+"Help" = "Aiuto";
+"Sorry" = "Spiacente";
+"Tabbar.Info" = "Info";
+"Tabbar.Drafts" = "Bozze";
+"Tabbar.Main" = "Principale";
+"Onboarding.Title" = "Rendi le tue Stories splendide con Font Unici!";
+"Onboarding.Message1" = "Accendi la tua Fantasia — Scegli Font che Danno Vita alle tue Parole!";
+"Onboarding.Message2" = "Esplora una Vasta Libreria di Font e Dai un Tocco Perfetto ai tuoi Design!";
+"Onboarding.Message3" = "Risplendi con Font Esclusivi e Mostra il tuo Stile al Mondo!";
+"Onboarding.Message4" = "Conosci FontellaIA — La tua Amica Creativa per Didascalie Perfette!";
+"Onboarding.Message5" = "Chatta con FontellaIA per Idee di Testo Accattivanti per le tue Foto!";
+"Onboarding.Message6" = "A corto di Parole? FontellaIA Suggerisce Testi Stupendi in Pochi Secondi!";
+"Onboarding.Message7" = "Dai Sprint ai tuoi Post con le Idee Uniche di FontellaIA — Prova Ora!";
+"Continue" = "Continua";
+"Help" = "Aiuto";
+"Sorry" = "Spiacente";
+"Tabbar.Info" = "Info";
+"Tabbar.Drafts" = "Bozze";
+"Tabbar.Main" = "Principale";
+
+"Error.Message.Purchase" = "Ci scusiamo, il tuo acquisto non è stato completato.";
+"Error.Message.EmptyImage" = "Non c'è ancora un'immagine da salvare.";
+"Error.Message.Saving" = "Errore durante il salvataggio dell'immagine:";
+"Success.Message.Saving" = "Immagine salvata con successo nella galleria.";
+"Error.Message.Limit" = "Hai raggiunto il limite giornaliero di salvataggi gratuiti. Questo limite si resetterà domani. Se desideri un accesso illimitato, puoi acquistare l'abbonamento Pro.";
+"Error.Message.ProContent" = "Questo font e altre funzionalità premium sono disponibili solo con un abbonamento Pro. Se desideri un accesso illimitato, puoi acquistare l'abbonamento Pro.";
+"Drafts.Header" = "Le mie bozze:";
+"Info.FirstSection" = "Account & Pagamento:";
+"Info.SecondSection" = "Legale & Supporto:";
+"Info.ThirdSection" = "Valuta & Condividi:";
+"Info.LicensePayment" = "Acquista Pro";
+"Info.LicensePayment.Manage" = "Gestisci Pro";
+"Info.RestorePurchases" = "Ripristina acquisti";
+"Info.DataBackup" = "Backup dei dati";
+"Info.EnterPromoCode" = "Inserisci codice promozionale";
+"Info.UserAgreement" = "Contratto utente";
+"Info.PrivacyPolicy" = "Informativa sulla privacy";
+"Info.HelpInstructionsTraining" = "Aiuto / Istruzioni";
+"Info.ContactInfo" = "Contattaci";
+"Info.Rate" = "Valuta l'app";
+"Info.InviteFriends" = "Invita amici";
+
+"Subs.Monthly" = "Mensile";
+"Subs.Yearly" = "Annuale";
+"Subs.Text" = "- Fontes esclusive illimitate\n- Accesso illimitato alla condivisione";
+"Subs.Plan.Savingtext" = "Oppure RISPARMIA il 33% con un";
+"Subs.Plan.Yearly1" = "Annuale: 14 giorni gratis, poi ";
+"Subs.Plan.Yearly2" = "/anno — annulla quando vuoi!";
+"Subs.Plan.Monthly1" = "Mensile: 14 giorni gratis, poi ";
+"Subs.Plan.Monthly2" = "/mese — annulla quando vuoi!";
+"FreeTrial.daysLeft" = "giorni di prova gratuita rimanenti";
+
+"AI" = "IA";
+"FontellaAIChat" = "Chat con FontellaIA";
+"AIBot.systemPromptFirst" = "Sei un assistente creativo. Il tuo compito è aiutare gli utenti a creare testi accattivanti, coinvolgenti e descrittivi per le loro immagini. Il testo deve essere esteticamente piacevole, in linea con l’umore o il tema dell’immagine, e usare i font creativi dell’app. Fai domande sul contenuto, l’emozione o il messaggio dell’immagine, poi suggerisci descrizioni originali e personalizzate per esprimere i loro pensieri in modo unico.";
+"AIBot.systemPrompt" = "Voglio che ti ricordi che mi interessano testi accattivanti, coinvolgenti e descrittivi per la mia immagine.";
+"AIBot.Limit" = "Hai raggiunto il limite giornaliero. Passa a Pro per continuare.";
+"AIBot.subscribe" = "Passa a Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Ciao";
+"AI.Startmessage1" = "Ti servono idee per post? Sono FontellaIA, il tuo assistente IA amichevole!";
+"AI.Startmessage2" = "Scegli un tema e ti proporrò idee per i tuoi post.";
+"AI.EndMessage" = "Che ne pensi? Se non è perfetto, posso creare un’altra opzione!\n(Tocca like per usare il modello o dislike per rigenerare)";

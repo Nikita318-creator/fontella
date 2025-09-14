@@ -1,0 +1,73 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+"Save" = "Guardar";
+"Error" = "Error";
+"Success" = "Éxito";
+"Done" = "Hecho";
+"Ok" = "Aceptar";
+"Back" = "Atrás";
+"Next" = "Siguiente";
+"Continue" = "Continuar";
+"Help" = "Ayuda";
+"Sorry" = "Lo siento";
+"Tabbar.Info" = "Información";
+"Tabbar.Drafts" = "Borradores";
+"Tabbar.Main" = "Principal";
+"Onboarding.Title" = "¡Eleva tus Stories con Fuentes Geniales!";
+"Onboarding.Message1" = "¡Despierta tu Imaginación — Elige Fuentes que Dan Vida a tus Palabras!";
+"Onboarding.Message2" = "¡Sumérgete en una Gran Colección de Fuentes y Perfecciona tus Diseños!";
+"Onboarding.Message3" = "¡Destaca con Fuentes Únicas y Muestra tu Estilo al Mundo!";
+"Onboarding.Message4" = "¡Conoce a FontellaIA — Tu Compañera Creativa para Subtítulos Perfectos!";
+"Onboarding.Message5" = "¡Chatea con FontellaIA para Ideas de Texto Atractivas para tus Fotos!";
+"Onboarding.Message6" = "¿Sin Palabras? ¡FontellaIA Sugiere Textos Increíbles en Segundos!";
+"Onboarding.Message7" = "¡Impulsa tus Posts con Ideas Únicas de FontellaIA — Prueba Ahora!";
+
+"Error.Message.Purchase" = "Lo sentimos, tu compra no se completó.";
+"Error.Message.EmptyImage" = "Aún no hay imagen para guardar.";
+"Error.Message.Saving" = "Error al guardar la imagen:";
+"Success.Message.Saving" = "Imagen guardada con éxito en la galería.";
+"Error.Message.Limit" = "Has alcanzado el límite diario de guardados gratuitos. Este límite se restablecerá mañana. Si deseas acceso ilimitado, puedes comprar la suscripción Pro.";
+"Error.Message.ProContent" = "Esta fuente y otras funciones premium solo están disponibles con una suscripción Pro. Si deseas acceso ilimitado, puedes comprar la suscripción Pro.";
+"Drafts.Header" = "Mis borradores:";
+"Info.FirstSection" = "Cuenta y pago:";
+"Info.SecondSection" = "Legal y soporte:";
+"Info.ThirdSection" = "Calificar y compartir:";
+"Info.LicensePayment" = "Comprar Pro";
+"Info.LicensePayment.Manage" = "Gestionar Pro";
+"Info.RestorePurchases" = "Restaurar compras";
+"Info.DataBackup" = "Copia de seguridad de datos";
+"Info.EnterPromoCode" = "Introducir código promocional";
+"Info.UserAgreement" = "Acuerdo de usuario";
+"Info.PrivacyPolicy" = "Política de privacidad";
+"Info.HelpInstructionsTraining" = "Ayuda / Instrucciones";
+"Info.ContactInfo" = "Contáctanos";
+"Info.Rate" = "Calificar la app";
+"Info.InviteFriends" = "Invitar amigos";
+
+"Subs.Monthly" = "Mensual";
+"Subs.Yearly" = "Anual";
+"Subs.Text" = "- Fuentes exclusivas ilimitadas\n- Acceso ilimitado para compartir";
+"Subs.Plan.Savingtext" = "O AHORRA 33% con un";
+"Subs.Plan.Yearly1" = "Anual: 14 días gratis, luego ";
+"Subs.Plan.Yearly2" = "/año — ¡cancela cuando quieras!";
+"Subs.Plan.Monthly1" = "Mensual: 14 días gratis, luego ";
+"Subs.Plan.Monthly2" = "/mes — ¡cancela cuando quieras!";
+"FreeTrial.daysLeft" = "días de prueba gratis restantes";
+
+"AI" = "IA";
+"FontellaAIChat" = "Chat con FontellaIA";
+"AIBot.systemPromptFirst" = "Eres un asistente creativo. Tu trabajo es ayudar a los usuarios a crear textos llamativos, atractivos y descriptivos para sus imágenes. El texto debe ser estéticamente agradable, acorde al estado de ánimo o tema de la imagen, y usar fuentes creativas de la app. Haz preguntas sobre el contenido, la emoción o el mensaje de la imagen, luego sugiere descripciones originales y personalizadas para expresar sus ideas de forma única.";
+"AIBot.systemPrompt" = "Quiero que recuerdes que me interesan textos llamativos, atractivos y descriptivos para mi imagen.";
+"AIBot.Limit" = "Has alcanzado el límite de hoy. Actualiza a Pro para continuar.";
+"AIBot.subscribe" = "Actualiza a Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Hola";
+"AI.Startmessage1" = "¿Necesitas ideas para posts? ¡Soy FontellaIA, tu asistente IA amistoso!";
+"AI.Startmessage2" = "Elige un tema y brainstormearé ideas de posts para ti.";
+"AI.EndMessage" = "¿Qué te parece? Si no es ideal, ¡puedo crear otra opción!\n(Toca like para usar la plantilla o dislike para regenerar)";

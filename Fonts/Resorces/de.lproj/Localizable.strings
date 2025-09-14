@@ -1,0 +1,75 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+"Save" = "Speichern";
+"Error" = "Fehler";
+"Success" = "Erfolg";
+"Done" = "Fertig";
+"Ok" = "OK";
+"Back" = "Zurück";
+"Next" = "Weiter";
+"Continue" = "Fortsetzen";
+"Help" = "Hilfe";
+"Sorry" = "Entschuldigung";
+
+"Tabbar.Info" = "Info";
+"Tabbar.Drafts" = "Entwürfe";
+"Tabbar.Main" = "Haupt";
+
+"Onboarding.Title" = "Hebe deine Stories mit tollen Schriften hervor!";
+"Onboarding.Message1" = "Entfache deine Fantasie — Wähle Schriften, die deine Worte lebendig machen!";
+"Onboarding.Message2" = "Tauche in eine reiche Schriftenwelt ein und perfektioniere deine Werke!";
+"Onboarding.Message3" = "Strahle mit exklusiven Schriften und zeig der Welt deinen Stil!";
+"Onboarding.Message4" = "Triff FontellaKI — Deine kreative Chat-Partnerin für perfekte Texte!";
+"Onboarding.Message5" = "Chatte mit FontellaKI für eingängige Textideen passend zu deinen Fotos!";
+"Onboarding.Message6" = "Keine Worte? FontellaKI schlägt dir in Sekunden tolle Texte vor!";
+"Onboarding.Message7" = "Pepp deine Posts mit FontellaKIs einzigartigen Ideen auf — Jetzt testen!";
+
+"Error.Message.Purchase" = "Entschuldigung, Dein Kauf wurde nicht abgeschlossen.";
+"Error.Message.EmptyImage" = "Es gibt noch kein Bild zum Speichern.";
+"Error.Message.Saving" = "Fehler beim Speichern des Bildes:";
+"Success.Message.Saving" = "Bild erfolgreich in der Galerie gespeichert.";
+"Error.Message.Limit" = "Du hast das tägliche Limit für kostenlose Speicherungen erreicht. Dieses Limit wird morgen zurückgesetzt. Wenn Du unbegrenzten Zugriff möchtest, kannst Du das Pro-Abonnement kaufen.";
+"Error.Message.ProContent" = "Diese Schriftart und andere Premium-Funktionen sind nur mit einem Pro-Abonnement verfügbar. Wenn Du unbegrenzten Zugriff möchtest, kannst Du das Pro-Abonnement kaufen.";
+"Drafts.Header" = "Meine Entwürfe:";
+
+"Info.FirstSection" = "Konto & Zahlung:";
+"Info.SecondSection" = "Rechtliches & Support:";
+"Info.ThirdSection" = "Bewerten & Teilen:";
+"Info.LicensePayment" = "Pro kaufen";
+"Info.LicensePayment.Manage" = "Pro verwalten";
+"Info.RestorePurchases" = "Käufe wiederherstellen";
+"Info.DataBackup" = "Daten sichern";
+"Info.EnterPromoCode" = "Gutscheincode eingeben";
+"Info.UserAgreement" = "Nutzungsbedingungen";
+"Info.PrivacyPolicy" = "Datenschutzrichtlinie";
+"Info.HelpInstructionsTraining" = "Hilfe / Anleitung";
+"Info.ContactInfo" = "Kontaktiere uns";
+"Info.Rate" = "App bewerten";
+"Info.InviteFriends" = "Freunde einladen";
+"Subs.Monthly" = "Monatlich";
+"Subs.Yearly" = "Jährlich";
+"Subs.Text" = "- Unbegrenzte exklusive Schriftarten\n- Unbegrenzter Zugriff auf Teilen";
+"Subs.Plan.Savingtext" = "Oder SPARE 33% mit einem";
+"Subs.Plan.Yearly1" = "Jährlich: 14 Tage gratis, dann ";
+"Subs.Plan.Yearly2" = "/Jahr — jederzeit kündbar!";
+"Subs.Plan.Monthly1" = "Monatlich: 14 Tage gratis, dann ";
+"Subs.Plan.Monthly2" = "/Monat — jederzeit kündbar!";
+"FreeTrial.daysLeft" = "Tage der kostenlosen Probe übrig";
+
+"AI" = "KI";
+"FontellaAIChat" = "Chat mit FontellaKI";
+"AIBot.systemPromptFirst" = "Du bist ein kreativer Assistent. Deine Aufgabe ist es, Nutzern zu helfen, eingängigen, ansprechenden und beschreibenden Text für ihr Bild zu erstellen. Der Text soll ästhetisch sein, zur Stimmung oder zum Thema des Bildes passen und die kreativen Schriften der App nutzen. Stelle Fragen zum Inhalt, der Emotion oder der Botschaft des Bildes und biete dann originelle, personalisierte Vorschläge an, um ihre Gedanken einzigartig auszudrücken.";
+"AIBot.systemPrompt" = "Ich möchte, dass du dich erinnerst, dass ich an eingängigem, ansprechendem und beschreibendem Text für mein Bild interessiert bin.";
+"AIBot.Limit" = "Du hast das Tageslimit erreicht. Bitte upgrade auf Pro, um fortzufahren.";
+"AIBot.subscribe" = "Upgrade auf Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Hallo";
+"AI.Startmessage1" = "Brauchst du Post-Ideen? Ich bin FontellaKI, dein freundlicher KI-Assistent!";
+"AI.Startmessage2" = "Wähl ein Thema, ich brainstorme Post-Ideen für dich.";
+"AI.EndMessage" = "Was denkst du? Wenn’s nicht passt, kann ich dir was Neues zaubern!\n(Like tippen, um die Vorlage zu nutzen, oder Dislike, um neu zu generieren)";

@@ -1,0 +1,74 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+
+"Save" = "Zapisz";
+"Error" = "Błąd";
+"Success" = "Sukces";
+"Done" = "Gotowe";
+"Ok" = "OK";
+"Back" = "Wstecz";
+"Next" = "Dalej";
+"Continue" = "Kontynuuj";
+"Help" = "Pomoc";
+"Sorry" = "Przepraszam";
+"Tabbar.Info" = "Informacje";
+"Tabbar.Drafts" = "Robocze";
+"Tabbar.Main" = "Główne";
+"Onboarding.Title" = "Podnieś swoje Stories z Pięknymi Czcionkami!";
+"Onboarding.Message1" = "Rozpal swoją Wyobraźnię — Wybierz Czcionki, które Ożywiają Twoje Słowa!";
+"Onboarding.Message2" = "Zanurz się w Bogatej Bibliotece Czcionek i Dopracuj swoje Projekty!";
+"Onboarding.Message3" = "Zabłyśnij z Unikalnymi Czcionkami i Pokaż Swój Styl Światu!";
+"Onboarding.Message4" = "Poznaj FontellaSI — Twoją Kreatywną Przyjaciółkę do Idealnych Podpisów!";
+"Onboarding.Message5" = "Czatuj z FontellaSI, by Dostać Chwytliwe Teksty do Twoich Zdjęć!";
+"Onboarding.Message6" = "Brak Słów? FontellaSI Zaproponuje Śliczne Teksty w Sekundę!";
+"Onboarding.Message7" = "Wzmocnij swoje Posty z Unikalnymi Pomysłami FontellaSI — Spróbuj Teraz!";
+
+"Error.Message.Purchase" = "Przepraszamy, Twoje zakupy nie zostały zakończone.";
+"Error.Message.EmptyImage" = "Nie ma jeszcze obrazu do zapisania.";
+"Error.Message.Saving" = "Błąd podczas zapisywania obrazu:";
+"Success.Message.Saving" = "Obraz został pomyślnie zapisany w galerii.";
+"Error.Message.Limit" = "Osiągnąłeś dzienny limit darmowych zapisów. Limit zostanie zresetowany jutro. Jeśli chcesz mieć nielimitowany dostęp, możesz wykupić subskrypcję Pro.";
+"Error.Message.ProContent" = "Ta czcionka i inne funkcje premium są dostępne tylko w ramach subskrypcji Pro. Jeśli chcesz mieć nielimitowany dostęp, możesz wykupić subskrypcję Pro.";
+"Drafts.Header" = "Moje robocze:";
+"Info.FirstSection" = "Konto i Płatności:";
+"Info.SecondSection" = "Prawo i Wsparcie:";
+"Info.ThirdSection" = "Ocena i Udostępnianie:";
+"Info.LicensePayment" = "Kup Pro";
+"Info.LicensePayment.Manage" = "Zarządzaj Pro";
+"Info.RestorePurchases" = "Przywróć zakupy";
+"Info.DataBackup" = "Kopia zapasowa danych";
+"Info.EnterPromoCode" = "Wprowadź kod promocyjny";
+"Info.UserAgreement" = "Umowa użytkownika";
+"Info.PrivacyPolicy" = "Polityka prywatności";
+"Info.HelpInstructionsTraining" = "Pomoc / Instrukcje";
+"Info.ContactInfo" = "Skontaktuj się z nami";
+"Info.Rate" = "Oceń aplikację";
+"Info.InviteFriends" = "Zaproś znajomych";
+
+"Subs.Monthly" = "Miesięcznie";
+"Subs.Yearly" = "Rocznie";
+"Subs.Text" = "- Nielimitowane ekskluzywne czcionki\n- Nielimitowany dostęp do udostępniania";
+"Subs.Plan.Savingtext" = "Lub OSZCZĘDŹ 33% z";
+"Subs.Plan.Yearly1" = "Roczny: 14 dni za darmo, potem ";
+"Subs.Plan.Yearly2" = "/rok — anuluj w każdej chwili!";
+"Subs.Plan.Monthly1" = "Miesięczny: 14 dni za darmo, potem ";
+"Subs.Plan.Monthly2" = "/miesiąc — anuluj w każdej chwili!";
+"FreeTrial.daysLeft" = "dni darmowego okresu pozostało";
+
+"AI" = "SI";
+"FontellaAIChat" = "Czat z FontellaSI";
+"AIBot.systemPromptFirst" = "Jesteś kreatywnym asystentem. Twoim zadaniem jest pomagać użytkownikom wymyślać chwytliwe, angażujące i opisowe teksty do ich zdjęć. Tekst ma być estetyczny, pasować do nastroju lub tematu zdjęcia i używać kreatywnych czcionek z aplikacji. Zadawaj pytania o treść, emocje lub przekaz zdjęcia, a potem sugeruj oryginalne i spersonalizowane opisy, by wyrazić ich myśli w unikalny sposób.";
+"AIBot.systemPrompt" = "Chcę, żebyś pamiętał, że interesują mnie chwytliwe, angażujące i opisowe teksty do mojego zdjęcia.";
+"AIBot.Limit" = "Osiągnąłeś dzisiejszy limit. Przejdź na Pro, by kontynuować.";
+"AIBot.subscribe" = "Przejdź na Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Cześć";
+"AI.Startmessage1" = "Potrzebujesz pomysłów na posty? Jestem FontellaSI, twój przyjazny asystent SI!";
+"AI.Startmessage2" = "Wybierz temat, a ja wymyślę dla ciebie pomysły na posty.";
+"AI.EndMessage" = "Co myślisz? Jeśli to nie to, mogę stworzyć inną opcję!\n(Kliknij like, by użyć szablonu, lub dislike, by wygenerować ponownie)";

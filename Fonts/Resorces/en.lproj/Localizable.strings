@@ -1,0 +1,88 @@
+/* 
+  Localizable.strings
+  Fonts
+
+  Created by Mikita on 7.01.25.
+  
+*/
+
+"Save" = "Save";
+"Error" = "Error";
+"Success" = "Success";
+"Done" = "Done";
+"Ok" = "Ok";
+"Back" = "Back";
+"Next" = "Next";
+"Continue" = "Continue";
+"Help" = "Help";
+"Sorry" = "Sorry";
+
+"Tabbar.Info" = "Info";
+"Tabbar.Drafts" = "Drafts";
+"Tabbar.Main" = "Main";
+
+"Onboarding.Title" = "Elevate Your Stories with Gorgeous Fonts!";
+"Onboarding.Message1" = "Spark Your Imagination — Pick Fonts That Bring Your Words to Life!";
+"Onboarding.Message2" = "Dive into a Rich Font Library and Give Your Creations a Flawless Finish!";
+"Onboarding.Message3" = "Shine with Exclusive Fonts and Show Off Your Vibe to the World!";
+"Onboarding.Message4" = "Meet FontellaAI — Your Creative Chat Buddy for Perfect Captions!";
+"Onboarding.Message5" = "Chat with FontellaAI to Get Catchy Text Ideas Tailored to Your Photos!";
+"Onboarding.Message6" = "Stuck on Words? Let FontellaAI Suggest Stunning Text in Seconds!";
+"Onboarding.Message7" = "Boost Your Posts with FontellaAI’s Unique Ideas — Try It Now!";
+
+"Error.Message.Purchase" = "We apologize, your purchase wasn't completed.";
+"Error.Message.EmptyImage" = "There is no image to save yet";
+"Error.Message.Saving" = "Error saving image:";
+"Success.Message.Saving" = "Image successfully saved to gallery.";
+"Error.Message.Limit" = "You have reached the daily limit of free saves. This limit will reset tomorrow. If you'd like unlimited access, you can purchase the Pro subscription.";
+"Error.Message.ProContent" = "This font and other premium features are only available with a Pro subscription. If you'd like unlimited access, you can purchase the Pro subscription.";
+
+"Drafts.Header" = "My Drafts:";
+
+"Info.FirstSection" = "Account & Payment:";
+"Info.SecondSection" = "Legal & Support:";
+"Info.ThirdSection" = "Rate & Share:";
+"Info.LicensePayment" = "Buy Pro";
+"Info.LicensePayment.Manage" = "Manage Pro";
+"Info.RestorePurchases" = "Restore Purchases";
+"Info.DataBackup" = "Data Backup";
+"Info.EnterPromoCode" = "Enter Promo Code";
+"Info.UserAgreement" = "User Agreement";
+"Info.PrivacyPolicy" = "Privacy Policy";
+"Info.HelpInstructionsTraining" = "Help / Instructions";
+"Info.ContactInfo" = "Contact Us";
+"Info.Rate" = "Rate the App";
+"Info.InviteFriends" = "Invite Friends";
+
+"Subs.Monthly" = "Monthly";
+"Subs.Yearly" = "Yearly";
+"Subs.Text" = "- Unlimited exclusive fonts\n- Unlimited sharing access";
+"Subs.Plan.Savingtext" = "Or SAVE 33% with a";
+"Subs.Plan.Yearly1" = "Yearly: 14 days free, then ";
+"Subs.Plan.Yearly2" = "/year — cancel anytime!";
+"Subs.Plan.Monthly1" = "Monthly: 14 days free, then ";
+"Subs.Plan.Monthly2" = "/month — cancel anytime!";
+"FreeTrial.daysLeft" = "days of free trial left";
+
+"AI" = "AI";
+"FontellaAIChat" = "Chat with FontellaAI";
+"AIBot.systemPromptFirst" = "You are a creative assistant. Your job is to help users come up with a catchy, engaging, and descriptive text for their image. The text should be aesthetically pleasing, matching the mood or theme of the image, and use creative fonts provided by the app. You should ask the user questions about the image's content, emotion, or message they want to convey, then offer suggestions for possible descriptions. Always aim for originality and personalization to help users express their thoughts in a unique way.";
+"AIBot.systemPrompt" = "I want you to remember that I am interested in catchy, engaging, and descriptive text for my image";
+"AIBot.Limit" = "You have reached the limit for today. Please Upgrade to Pro to continue.";
+"AIBot.subscribe" = "Upgrade to Pro";
+"AIBot.PRO" = "PRO";
+"AIBot.TextFirst" = "Hi";
+"AI.Startmessage1" = "Need some post ideas? I'm FontellaAI, your friendly AI assistant!";
+"AI.Startmessage2" = "Pick a topic and I'll brainstorm some post ideas for you.";
+"AI.EndMessage" = "What do you think? If it’s not quite right, I can whip up another option for you!\n(Tap like to use the template or tap dislike to regenerate the response)";
+
+// на потом
+//"AI.Greeting" = "Greeting";
+//"AI.Sports" = "Fitness";
+//"AI.Food" = "Food";
+//"AI.Travel" = "Travel";
+//"AI.Motivation" = "Motivation";
+//"AI.Relationships" = "Relationships";
+//"AI.Lifestyle" = "Lifestyle";
+//"AI.Nature" = "Nature";
+//"AI.Art" = "Art";
