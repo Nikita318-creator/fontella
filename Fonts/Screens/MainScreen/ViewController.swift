@@ -32,16 +32,7 @@ class ViewController: UIViewController {
         setupView()
         
         SubsManager.shared.trackFirstLaunch()
-        
-        InAppPurchaseManager.shared.checkSubscriptionStatus { isActive in
-            SubsManager.shared.remainingTrialDays = isActive.remainingTrialDays ?? 0
-
-            if isActive.isActive {
-                SubsManager.shared.saveSubscriptionStatus(isSubscribed: true)
-            } else {
-                SubsManager.shared.saveSubscriptionStatus(isSubscribed: false)
-            }
-        }
+        let _ = InAppPurchaseManager.shared
         
 //        uploadAll()//
     }
@@ -159,6 +150,9 @@ class ViewController: UIViewController {
             view.addSubview(onboardingMainView)
             onboardingMainView.snp.makeConstraints { make in
                 make.edges.equalTo(view.safeAreaLayoutGuide)
+            }
+            onboardingMainView.onFinish = { [weak self] in 
+                self?.showSubsView()
             }
             onboardingMainView.setup()
             UserDefaults.standard.set(true, forKey: "hasLaunchedBefore")

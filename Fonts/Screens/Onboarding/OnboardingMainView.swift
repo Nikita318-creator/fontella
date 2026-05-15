@@ -36,8 +36,11 @@ class OnboardingMainView: UIView {
         "f6"
     ]
     
+    var onFinish: (() -> Void)?
+    
     func setup() {
         backgroundColor = .black
+        closeButton.isHidden = true
         
         // Close Button (крестик сверху)
         closeButton.setImage(UIImage(systemName: "xmark.circle"), for: .normal)  // Используем стандартный системный крестик
@@ -148,6 +151,7 @@ class OnboardingMainView: UIView {
             descriptionLabel.text = descriptions[currentStep]
             imageView.image = UIImage(named: images[currentStep])
         } else {
+            onFinish?()
             removeFromSuperview()
             print("Онбординг завершен")
         }

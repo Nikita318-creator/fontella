@@ -87,8 +87,12 @@ class SubsView: UIView {
         contentView.addSubview(monthlyButton)
         
         // Yearly Button
-        let yearlyText = "Subs.Plan.Yearly1".localized() + "4.99$" + "Subs.Plan.Yearly2".localized()
-        yearlyButton.setTitle(yearlyText, for: .normal)
+        if let product = InAppPurchaseManager.shared.products.first(where: { $0.productId == StoreData.weeklyProductIdentifier }) {
+            let priceString = product.skProduct?.localizedPrice() ?? ""
+            let yearlyText = "Subs.Plan.Yearly1".localized() + priceString + "Subs.Plan.Yearly2".localized()
+            yearlyButton.setTitle(yearlyText, for: .normal)
+        }
+        
         yearlyButton.setTitleColor(.white, for: .normal)
         yearlyButton.titleLabel?.numberOfLines = 3
         yearlyButton.titleLabel?.textAlignment = .center
@@ -202,9 +206,11 @@ class SubsView: UIView {
                 make.centerX.equalToSuperview()
                 make.height.equalTo(100)
             }
+            separatorLabel.isHidden = true
+            monthlyCheckmarkButton.isHidden = true
             
             yearlyButton.snp.makeConstraints { make in
-                make.top.equalTo(separatorLabel.snp.bottom).offset(10)
+                make.top.equalTo(descriptionLabel.snp.bottom).offset(10)
                 make.left.equalToSuperview().offset(60)
                 make.right.equalToSuperview().offset(-30)
                 make.height.equalTo(120)
@@ -261,9 +267,11 @@ class SubsView: UIView {
                 make.centerX.equalToSuperview()
                 make.height.equalTo(40)
             }
+            separatorLabel.isHidden = true
+            monthlyCheckmarkButton.isHidden = true
             
             yearlyButton.snp.makeConstraints { make in
-                make.top.equalTo(separatorLabel.snp.bottom).offset(10)
+                make.top.equalTo(descriptionLabel.snp.bottom).offset(10)
                 make.left.equalToSuperview().offset(60)
                 make.right.equalToSuperview().offset(-30)
                 make.height.equalTo(100)
@@ -295,8 +303,8 @@ class SubsView: UIView {
         SubsManager.shared.isYearlyPlan = false
 
         // При нажатии на чекмарку для месячной подписки
-        isMonthlySelected = !isMonthlySelected // Переключаем состояние
-        isYearlySelected = !isMonthlySelected
+        isMonthlySelected = true // Переключаем состояние
+        isYearlySelected = false
         updateCheckmarkState()
     }
     
@@ -304,14 +312,14 @@ class SubsView: UIView {
         SubsManager.shared.isYearlyPlan = true
         
         // При нажатии на чекмарку для годовой подписки
-        isYearlySelected = !isYearlySelected // Переключаем состояние
-        isMonthlySelected = !isYearlySelected // Переключаем состояние
+        isYearlySelected = true // Переключаем состояние
+        isMonthlySelected = false // Переключаем состояние
         updateCheckmarkState()
     }
     
     @objc private func continueTapped() {
         purchaseSubsInAppStore(
-            productIdentifier: SubsManager.shared.isYearlyPlan ? StoreData.yearlyProductIdentifier : StoreData.monthlyProductIdentifier
+            productIdentifier: StoreData.weeklyProductIdentifier
         )
     }
     
@@ -346,7 +354,7 @@ class SubsView: UIView {
     private func purchaseSubsInAppStore(productIdentifier: String) { // TODO: month or year?
         removeFromSuperview()
         if let product = scProduct.first(where: { $0.productIdentifier == productIdentifier }) {
-            InAppPurchaseManager.shared.purchase(product: product) { [weak self] result in
+            InAppPurchaseManager.shared.purchase(productId: product.productIdentifier) { [weak self] result in
                 DispatchQueue.main.async {
                     switch result {
                     case .failed:
@@ -365,30 +373,15 @@ class SubsView: UIView {
     }
     
     private func getproducts() {
-        InAppPurchaseManager.shared.requestProducts { [weak self] products in
-            self?.scProduct = products
-            if let product = products.first(where: { $0.productIdentifier == StoreData.yearlyProductIdentifier }) {
-                let formatter = NumberFormatter()
-                formatter.numberStyle = .currency
-                formatter.locale = product.priceLocale
-                let priceString = formatter.string(from: product.price) ?? "N/A"
-                
-                DispatchQueue.main.async {
-                    self?.yearlyButton.setTitle("Subs.Plan.Yearly1".localized() + priceString + "Subs.Plan.Yearly2".localized(), for: .normal)
-                }
-            }
+        scProduct = InAppPurchaseManager.shared.products.compactMap { $0.skProduct }
+        if let product = InAppPurchaseManager.shared.products.first(where: { $0.productId == StoreData.weeklyProductIdentifier }) {
+            let priceString = product.skProduct?.localizedPrice() ?? ""
             
-            if let product = products.first(where: { $0.productIdentifier == StoreData.monthlyProductIdentifier }) {
-                let formatter = NumberFormatter()
-                formatter.numberStyle = .currency
-                formatter.locale = product.priceLocale
-                let priceString = formatter.string(from: product.price) ?? "N/A"
-                
-                DispatchQueue.main.async {
-                    self?.monthlyButton.setTitle("Subs.Plan.Monthly1".localized() + priceString + "Subs.Plan.Monthly2".localized(), for: .normal)
-                }
+            DispatchQueue.main.async {
+                self.yearlyButton.setTitle("Subs.Plan.Yearly1".localized() + priceString + "Subs.Plan.Yearly2".localized(), for: .normal)
             }
         }
+        monthlyButton.isHidden = true
     }
 }
 

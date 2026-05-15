@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import ApphudSDK
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -13,6 +14,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        
+        Apphud.start(apiKey: "app_1VMJNn2fffkNbAcJ8zW7TgdgKviT5W")
+        let idfv = UIDevice.current.identifierForVendor?.uuidString ?? ""
+        Apphud.setDeviceIdentifiers(idfa: nil, idfv: idfv)
+        
         return true
     }
 

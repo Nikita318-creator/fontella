@@ -23,7 +23,7 @@ class InfoViewController: UIViewController, UITableViewDelegate, UITableViewData
     private var instructionImageView: UIImageView?  // Новая картинка для инструкции
     private let iconImageView = UIImageView(image: UIImage(named: "settings"))
     private var proImageView = UIImageView(image: UIImage(named: "pro"))
-    private let subsView = SubsView()
+    private lazy var subsView = SubsView()
     
     // Заголовки секций
     private let sectionHeaders = [
@@ -237,26 +237,6 @@ class InfoViewController: UIViewController, UITableViewDelegate, UITableViewData
                 cell.textLabel?.attributedText = attributedText
             }
             
-            InAppPurchaseManager.shared.checkSubscriptionStatus { [weak self] result in
-                guard let self else { return }
-                
-                if SubsManager.shared.remainingTrialDays != (result.remainingTrialDays ?? 0) {
-                    SubsManager.shared.remainingTrialDays = result.remainingTrialDays ?? 0
-                    self.tableView.reloadData()
-                }
-
-//                if result.isActive && result.isTrialPeriod && (result.remainingTrialDays ?? 0) > 0 {
-//                    let mainText = firstSectionItems[indexPath.row]
-//                    let attributedText = NSMutableAttributedString(string: mainText)
-//                    attributedText.append(
-//                        NSAttributedString(
-//                            string: "\t(" + "\(SubsManager.shared.remainingTrialDays) " + "FreeTrial.daysLeft".localized() + ")",
-//                            attributes: [.font: UIFont.italicSystemFont(ofSize: 14)]
-//                        )
-//                    )
-//                    cell.textLabel?.attributedText = attributedText
-//                }
-            }
         case 1:
             cell.textLabel?.text = secondSectionItems[indexPath.row]
         case 2:
@@ -311,19 +291,7 @@ class InfoViewController: UIViewController, UITableViewDelegate, UITableViewData
                 self?.subsView.scrollView.scrollToBottom()
             })
         case 1:
-            InAppPurchaseManager.shared.closure = { [weak self] result in
-                DispatchQueue.main.async {
-                    switch result {
-                    case .failed:
-                        print("faild")
-                    case .purchased:
-                        SubsManager.shared.saveSubscriptionStatus(isSubscribed: true)
-                    case .restored:
-                        SubsManager.shared.saveSubscriptionStatus(isSubscribed: true)
-                    }
-                }
-            }
-            InAppPurchaseManager.shared.restorePurchases()
+            InAppPurchaseManager.shared.restorePurchases { _ in }
         case 2:
             print("Data Backup tapped")
         case 3:

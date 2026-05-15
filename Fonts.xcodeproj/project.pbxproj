@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		105BE6682D33F41300E82545 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 105BE6672D33F41300E82545 /* SnapKit */; };
+		108ED6872FB7D7E800CC9FCA /* ApphudSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 108ED6862FB7D7E800CC9FCA /* ApphudSDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -54,6 +55,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				105BE6682D33F41300E82545 /* SnapKit in Frameworks */,
+				108ED6872FB7D7E800CC9FCA /* ApphudSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,6 +100,7 @@
 			name = Fontella;
 			packageProductDependencies = (
 				105BE6672D33F41300E82545 /* SnapKit */,
+				108ED6862FB7D7E800CC9FCA /* ApphudSDK */,
 			);
 			productName = Fonts;
 			productReference = 10629AA12D2CCC2E008BA524 /* Fontella.app */;
@@ -124,17 +127,12 @@
 			knownRegions = (
 				en,
 				Base,
-				fr,
-				de,
-				it,
-				pl,
-				"pt-BR",
-				es,
 			);
 			mainGroup = 10629A982D2CCC2E008BA524;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				105BE6662D33F41300E82545 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				108ED6852FB7D7E800CC9FCA /* XCRemoteSwiftPackageReference "ApphudSDK" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 10629AA22D2CCC2E008BA524 /* Products */;
@@ -186,12 +184,12 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.129;
+				MARKETING_VERSION = 2.2;
 				PRODUCT_BUNDLE_IDENTIFIER = Natallia.com.Fontella.v;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -220,12 +218,12 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.129;
+				MARKETING_VERSION = 2.2;
 				PRODUCT_BUNDLE_IDENTIFIER = Natallia.com.Fontella.v;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -388,6 +386,14 @@
 				minimumVersion = 5.7.1;
 			};
 		};
+		108ED6852FB7D7E800CC9FCA /* XCRemoteSwiftPackageReference "ApphudSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apphud/ApphudSDK";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -395,6 +401,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 105BE6662D33F41300E82545 /* XCRemoteSwiftPackageReference "SnapKit" */;
 			productName = SnapKit;
+		};
+		108ED6862FB7D7E800CC9FCA /* ApphudSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 108ED6852FB7D7E800CC9FCA /* XCRemoteSwiftPackageReference "ApphudSDK" */;
+			productName = ApphudSDK;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

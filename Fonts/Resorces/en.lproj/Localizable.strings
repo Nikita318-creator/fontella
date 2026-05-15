@@ -58,9 +58,9 @@
 "Subs.Yearly" = "Yearly";
 "Subs.Text" = "- Unlimited exclusive fonts\n- Unlimited sharing access";
 "Subs.Plan.Savingtext" = "Or SAVE 33% with a";
-"Subs.Plan.Yearly1" = "Yearly: 14 days free, then ";
-"Subs.Plan.Yearly2" = "/year — cancel anytime!";
-"Subs.Plan.Monthly1" = "Monthly: 14 days free, then ";
+"Subs.Plan.Yearly1" = "3 days free, then ";
+"Subs.Plan.Yearly2" = "/week — cancel anytime!";
+"Subs.Plan.Monthly1" = "3 days free, then ";
 "Subs.Plan.Monthly2" = "/month — cancel anytime!";
 "FreeTrial.daysLeft" = "days of free trial left";
 
